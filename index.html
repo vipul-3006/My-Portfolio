@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-p+U+lfc+UeG+WEx+bSgdyuEkUO2N7m+5G0ygOEkRYvyy+Q5LQ1f5O3D1TME4lMSh3U+rV+vV5O4g7tX0dlDmyw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+/>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.jpg" class="logo"/>
+                <ul id="sidemenu">
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <img src="images/iconss.svg" onclick="closemenu()" alt="cross icon" class='icon' width="40" height="40"/>
+                </ul>
+                <img src="images/design.png" onclick="openmenu()" alt="Menu Icon" class="image1" width="40" height="40">
+            </nav>
+            <div class="header-text">
+                <p>FullStack Developer</p>
+                <h1>Hi, I'm <span>Vipul Sathwik</span><br> From Telangana</h1>
+            </div>
+        </div>
+    </div>
+    <!-----------about----------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/middle.jpg"/>
+                </div> 
+                <div class="about-col-2">
+                     <h1 class="sub-title">About Me</h1>
+                     <p>I’m a passionate Full Stack Developer with experience in building responsive, user-friendly web applications using technologies like JavaScript, React, Node.js, and MongoDB. 
+                        I enjoy working across the full development stack, from designing clean front-end interfaces to developing efficient, scalable back-end systems. 
+                        I’m a quick learner, constantly exploring new tools and frameworks to stay current in the fast-evolving tech world. 
+                        Collaboration, clean code, and problem-solving are at the core of my work ethic.
+                         My goal is to build impactful digital solutions that improve user experiences.
+                    </p> 
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Frontend Development</span><br>Designing Web interfaces</li>
+                            <li><span>Backend Development</span><br>Server-side logic, databases, APIs</li>
+                            <li><span>FullStack Development</span><br>Both Frontend & Backend</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025-Current</span><br>Full Stack Developer Trainee – NxtWave CCBP 4.0 Intensive Program</li>
+                            <li><span>May-2025</span><br>Project:Jobby App Clone – Backend Integration Project</li>
+                            <li><span>July-2025</span><br>Project: Tasty Kitchens – Food Ordering App (Full Stack)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2021-2025</span><br>Bachelor of Technology (B.Tech) in ECE(electronics and Communication)</li>
+                            <li><span>2025-Present</span><br>Full Stack Development Program (CCBP 4.0 Intensive)</li>
+                        </ul>
+                    </div>
+                </div> 
+            </div>
+        </div>
+
+    </div>
+<!----------Services-------------->
+<div id="services">
+    <div class="container">
+          <h1 class="sub-title">My Services</h1>
+          <div class="services-list">
+            <div>
+                <h2>💻 Web Development</h2>
+                <p>End-to-end web app development using MERN stack.</p>
+                <a href="#">Learn More</a>
+            </div>
+             <div>
+                <h2>🛠 API Development</h2>
+                <p>Build secure and efficient RESTful APIs with Node.js and Express.</p>
+                <a href="#">Learn More</a>
+            </div>
+              <div>
+                <h2>🎨 UI Design(Basic)</h2>
+                <p>Design simple, clean, responsive user interfaces with React and CSS..</p>
+                <a href="#">Learn More</a>
+            </div>
+          </div>
+
+    </div>
+</div>
+<!--------Projects------------->
+<div id="projects">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="project-list">
+            <div class="project">
+                <img src="images/kitchensss.webp"/>
+                <div class="layer">
+                    <h3>🍽️ Tasty Kitchens</h3>
+                    <p>A food ordering web app that displays restaurant menus, food items, and allows users to place orders.</p>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="images/nxttrendz.jpg"/>
+                <div class="layer">
+                    <h3>🛍️ NxtTrendz</h3>
+                    <p>An e-commerce web app inspired by Flipkart/Amazon, featuring product listings, search, filtering, and cart features.</p>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+            <div class="project">
+                <img src="images/jobby.jpg"/>
+                <div class="layer">
+                    <h3>💼 Jobby App</h3>
+                    <p>A job search platform that allows users to view, filter, and apply for job listings.</p>
+                    <a href="#">🔗</a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+
+    </div>
+</div>
+<!----------contact------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p>📤 Vipulshetty853@gmail.com</p>
+                <p>📞 9347143436</p>
+                <div class="social-icons">
+                  <a href="https://www.facebook.com/share/1ECcMz2vRV/vipul.sathwik.3"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" alt="Facebook" width="30" /></a>
+                  <a href="https://github.com/vipul-3006"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="30" /></a>
+                  <a href="https://www.linkedin.com/in/anchuri-vipul-sathwik-969a5a32b"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="30" /></a>
+                  <a href="https://www.instagram.com/mr___vipul__30?igsh=MXQ0bmF4dnlvMzFmNA=="><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="instagram" width="30"/></a>
+                </div>
+                <a href="images/resume.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required/>
+                    <input type="email" name="Email" placeholder="Your Email" required/>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+    <script>
+        var tablinks = document.getElementsByClassName('tab-links');
+        var tabcontents = document.getElementsByClassName('tab-contents');
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove('active-link')
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove('active-tab')
+            }
+            event.currentTarget.classList.add('active-link');
+            document.getElementById(tabname).classList.add('active-tab')
+        }
+    </script>
+    <script>
+        var sidemenuu = document.getElementById('sidemenu')
+        function openmenu(){
+            sidemenuu.style.right = '0';
+
+        }
+        function closemenu() {
+            sidemenuu.style.right = '-200px'
+        }
+    </script>
+    <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycby8tUZTLjDHu-X_-DJENt2yvssavwNO947iKI9GUy6C1Nsd1MxIailHuzMitFO-qR8/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById('msg')
+
+    form.addEventListener('submit', e => {
+    e.preventDefault()
+     fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = 'Message Sent Successfully'
+        setTimeout(function(){
+            msg.innerHTML = ''
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+    
+</body>
+</html>
